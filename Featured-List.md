@@ -1,4 +1,4 @@
-Amaplon, an Amazon clone, is an E-commerce application that allows users to create a profile and search for several items they might be interested in looking at.
+Amaplom, an Amazon clone, is an E-commerce application that allows users to create a profile and search for several items they might be interested in looking at.
 ## 1. Hosting
 ## 2. User Authentication - CRUD
 * Users can sign up, sign in, log out
