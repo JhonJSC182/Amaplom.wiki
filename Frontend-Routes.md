@@ -1,0 +1,19 @@
+- `/`
+  - `Home`
+- `login`
+  - `SessionForm`
+- `/signup`
+  - `SessionForm`
+- `/product`
+  - `ProductIndex`
+- `/product/:productId`
+  - `ProductDetails`
+- `/cart`
+  - `cart`
+    - `CartItem`
+- `/account`
+  - `UserProfile`
+- `/reviews/:productId`
+  - `ProductReviews`
+    - `ReviewItem`
+  
