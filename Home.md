@@ -3,5 +3,5 @@ Welcome to the Amaplom wiki!
 * [MVP List](https://github.com/JhonJSC182/Amaplom/wiki/Featured-List)
 * [Database Schema](https://github.com/JhonJSC182/Amaplom/wiki/Database-Schema)
 * Sample State
-* Frontend Routes and Components
+* [Frontend Routes](https://github.com/JhonJSC182/Amaplom/wiki/Frontend-Routes)
 * Backend Routes
