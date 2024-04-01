@@ -10,6 +10,13 @@
 ### Session
   - `GET /api/session` - Restore user session.
   - `POST /api/session` - Log in to user account.
+
+### Products
+  - `GET /api/products` - Returns list of products
+  - `GET /api/products/:id ` - Returns a specific products
+
+### Cart
+  - `POST /api/cart_items` -Adds an item to the cart
   - `DELETE /api/cart_items/:id` - Removes a product from the user's cart
 
 ### Reviews
